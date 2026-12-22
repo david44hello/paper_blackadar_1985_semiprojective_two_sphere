@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-22 05:41:50 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: aea0b02cb31d07be36059d0501ad5892d87ffcfa5cd0282039fe9f99bae7da3e
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-22 05:41:44 UTC (signed by DigiCert, serial 0xC495AB34431AD0654BCC388D1C22EFA5; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-22 05:41 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981139 at 2026-12-22 06:17:24 UTC (block hash 000000000000000000008dd4f4c1a0ffc259bf9b848570216753ea908e343e00; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 aea0b02cb31d07be36059d0501ad5892d87ffcfa5cd0282039fe9f99bae7da3e) at 2026-12-22 05:41:44 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): blackadar_1985_semiprojective_two_sphere_v1.pdf.tsr certifies blackadar_1985_semiprojective_two_sphere_v1.pdf (SHA-256 17c5ec989ff8c25c52afef799c6f4ac1b04bf925e2bcdbb676df26616bfe47ff) at 2026-12-22 05:41:44 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 aea0b02cb31d07be36059d0501ad5892d87ffcfa5cd0282039fe9f99bae7da3e) — Pending Bitcoin confirmation — submitted 2026-12-22 05:41 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): blackadar_1985_semiprojective_two_sphere_v1.pdf.ots certifies blackadar_1985_semiprojective_two_sphere_v1.pdf (SHA-256 17c5ec989ff8c25c52afef799c6f4ac1b04bf925e2bcdbb676df26616bfe47ff) — Pending Bitcoin confirmation — submitted 2026-12-22 05:41 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 aea0b02cb31d07be36059d0501ad5892d87ffcfa5cd0282039fe9f99bae7da3e) — Confirmed in Bitcoin block #981139 at 2026-12-22 06:17:24 UTC (block 000000000000000000008dd4f4c1a0ffc259bf9b848570216753ea908e343e00).
+- OpenTimestamps (.ots): blackadar_1985_semiprojective_two_sphere_v1.pdf.ots certifies blackadar_1985_semiprojective_two_sphere_v1.pdf (SHA-256 17c5ec989ff8c25c52afef799c6f4ac1b04bf925e2bcdbb676df26616bfe47ff) — Confirmed in Bitcoin block #981139 at 2026-12-22 06:17:24 UTC (block 000000000000000000008dd4f4c1a0ffc259bf9b848570216753ea908e343e00).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
