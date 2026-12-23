@@ -1,0 +1,22 @@
+paper_claim	paper_section	lean_declaration	scope_class	scope_notes	comparator
+Main Theorem, the soft spheres exist	Section 1, Section 2	SoftSphere.soft_sphere_exists	PROVED	For every delta >= 0. Also separable and not zero.	yes
+Main Theorem (a)	Section 1	SoftSphere.main_theorem_a	PROVED	For every algebra with the universal property of S_delta, with existence. No outside result.	yes
+Main Theorem (b), first sentence	Section 1	SoftSphere.main_theorem_b_limit	PROVED	Lean's n = 0, 1, 2, ... stands for the paper's n + 1. The canonical maps are surjective. No outside result.	yes
+Main Theorem (b), second sentence	Section 1	SoftSphere.main_theorem_b_strongShapeSystem	PROVED	C(S^2) has a strong shape system. No outside result.	yes
+Section 5, C(Y) for finite wedges Y	Section 5	SoftSphere.finite_wedge_strongShapeSystem	PROVED	No outside result. Wedges of k circles and l two-spheres, k and l can be 0.	yes
+Main Theorem (c), first sentence	Section 1	SoftSphere.main_theorem_c	PROVED GIVEN	Given Thiel, Theorem 4.9(4), cited in the paper as Corollary 4.5 with Blackadar, Corollary 4.11 (homotopy).	yes
+Main Theorem (c), second sentence	Section 1	SoftSphere.main_theorem_c_simplyConnected	PROVED GIVEN	Given the result above and Wall, Proposition 3.3, p. 67 (wall). The paper derives this case from the theorems of Hurewicz and Whitehead.	yes
+Section 5, C*(F_2) is not exact (Wassermann)	Section 5	SoftSphere.freeGroup_not_exact	PROVED	The paper cites this theorem.	yes
+Main Theorem (d)	Section 1	SoftSphere.main_theorem_d	PROVED	No outside result.	yes
+Abstract and Lemma 2.2, first part	Abstract, Section 2	SoftSphere.critical_levels	PROVED	For projections over the bounded operators of a nonzero Hilbert space.	yes
+Abstract and Lemma 2.2, second part	Abstract, Section 2	SoftSphere.critical_levels_attained	PROVED	For every n >= 2 over the n x n matrices.	yes
+Lemma 2.1, S_0 = C(S^2)	Section 2	SoftSphere.lemma_2_1_sphere	PROVED		no
+Lemma 2.1, the limit	Section 2	SoftSphere.lemma_2_1_limit	PROVED	For every nonincreasing sequence of levels with limit 0.	no
+Theorem 4.2	Section 4	SoftSphere.theorem_4_2	PROVED	The ideal is the kernel of a unital *-homomorphism.	no
+Proposition 4.3	Section 4	SoftSphere.proposition_4_3	PROVED		no
+Proposition 4.4	Section 4	SoftSphere.proposition_4_4	PROVED	The rank is that of the 2k x 2k matrix.	no
+The minimal norm is a genuine supremum		SoftSphere.minNorm_isLUB	PROVED	Added: the set in the definition is bounded and not empty.	no
+The maximal norm is a genuine supremum		SoftSphere.maxNorm_isLUB	PROVED	Added: the set in the definition is bounded and not empty.	no
+Full group C*-algebras exist for groups in `Type`		SoftSphere.exists_isGroupCStarAlgebra	PROVED	Added: so freeGroup_not_exact speaks about an actual algebra.	no
+Section 5, free fundamental group	Section 5	SoftSphere.section_5_free_fundamental_group	PROVED GIVEN	Given the two results used in the second sentence of (c).	no
+Corollary 5.1	Section 5	SoftSphere.corollary_5_1	PROVED GIVEN	Given Carrion and Schafhauser, Theorem A. The property is defined after Definitions 1.1, 1.3 and 5.1 of their paper.	no
